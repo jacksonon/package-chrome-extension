@@ -1,0 +1,17 @@
+{
+  "name": "upload",
+  "version": "1.0.0",
+  "description": "This workspace includes `build-extension.cjs`, a Node.js build pipeline that bundles and obfuscates Chrome extension JavaScript using **esbuild** and **javascript-obfuscator**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.25.10",
+    "javascript-obfuscator": "^4.1.1"
+  }
+}
